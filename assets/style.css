@@ -115,8 +115,7 @@ h2 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.15; margin: 0 0 16px; l
 .section-lead { color: var(--muted); font-size: 19px; max-width: 680px; margin: 0 0 40px; }
 
 /* 기능 칸 */
-.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-@media (max-width: 1000px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
 .card {
